@@ -1,0 +1,484 @@
+[
+  {
+    "category": "Unternehmensstrategie & Wachstum",
+    "subcategory": "Geschäftsmodellentwicklung",
+    "question": "Wie entwickle ich ein tragfähiges Geschäftsmodell?",
+    "answer": "Skizziere dein Geschäftsmodell mit dem Business Model Canvas (Werteangebot, Segmente, Kanäle, Einnahmen/Kosten etc.). Teste die wichtigsten Annahmen früh mit Kundeninterviews und MVPs; iteriere Funktionalitäten und Pricing auf Basis messbarer Signale (Retention, Conversion, CAC/LTV).",
+    "tags": [
+      "Business Model Canvas",
+      "MVP",
+      "Validierung"
+    ],
+    "sources": [
+      "https://www.strategyzer.com/library/the-business-model-canvas",
+      "https://www.strategyzer.com/business-models-the-toolkit-to-design-a-disruptive-company"
+    ]
+  },
+  {
+    "category": "Unternehmensstrategie & Wachstum",
+    "subcategory": "Wettbewerbsanalyse",
+    "question": "Welche Methode nutze ich für eine schnelle Wettbewerbsanalyse?",
+    "answer": "Für eine Branchenanalyse nutze Porters Five Forces (Kunden-/Lieferantenmacht, Substituten, neue Anbieter, Rivalität). Ergänze eine Perceptual Map (Preis vs. Nutzen/Qualität), um Positionierungslücken sichtbar zu machen.",
+    "tags": [
+      "Five Forces",
+      "Perceptual Map",
+      "Positionierung"
+    ],
+    "sources": [
+      "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-five-forces.aspx",
+      "https://online.hbs.edu/blog/post/perceptual-map"
+    ]
+  },
+  {
+    "category": "Unternehmensstrategie & Wachstum",
+    "subcategory": "Marktanalyse & Positionierung",
+    "question": "Wie formuliere ich ein überzeugendes Positioning Statement?",
+    "answer": "Definiere Zielkunde, Kategorie, Benefit und Proof. Beispiel: „Für [Zielkunde], der [Bedarf], ist [Marke] die/der [Kategorie] die/der [Alleinstellungsnutzen], weil [Beweis].“",
+    "tags": [
+      "Brand Positioning",
+      "Value Proposition"
+    ],
+    "sources": [
+      "https://online.hbs.edu/blog/post/brand-positioning-statement",
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Unternehmensstrategie & Wachstum",
+    "subcategory": "Skalierung",
+    "question": "Was sind Kernhebel für Skalierung?",
+    "answer": "Standardisiere Angebote, automatisiere wiederkehrende Prozesse, und baue wiederholbare, messbare Akquise-Kanäle (Playbooks, KPIs). Achte auf Kapazitätsplanung (Ops, Support) und Unit Economics (LTV/CAC > 3, Payback < 12 Monate als Daumenregel).",
+    "tags": [
+      "Skalierung",
+      "Unit Economics",
+      "Playbooks"
+    ],
+    "sources": [
+      "https://hbr.org/2007/11/mapping-your-competitive-position",
+      "https://online.hbs.edu/blog/post/segmentation-targeting-and-product-positioning"
+    ]
+  },
+  {
+    "category": "Unternehmensstrategie & Wachstum",
+    "subcategory": "Strategische Partnerschaften",
+    "question": "Worauf achte ich bei strategischen Partnerschaften?",
+    "answer": "Wähle Partner mit komplementären Assets (Reichweite, Technologie, Distribution). Definiere gemeinsame Ziele, Governance (KPIs, Steering), IP-/Datenrechte und Exit-Klauseln vor Start.",
+    "tags": [
+      "Partnerschaften",
+      "Governance",
+      "Komplementarität"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Finanzen & Investitionen",
+    "subcategory": "Fördermittel & Zuschüsse",
+    "question": "Wo finde ich aktuelle Förderprogramme in Deutschland?",
+    "answer": "Nutze die Förderdatenbank des Bundes sowie KfW-Programme (Kredite/Zuschüsse, teils mit Tilgungszuschuss). Prüfe zusätzlich BAFA-/Landesprogramme und IHK-Übersichten passend zu deinem Vorhaben.",
+    "tags": [
+      "Fördermittel",
+      "KfW",
+      "BAFA"
+    ],
+    "sources": [
+      "https://www.foerderdatenbank.de/FDB/DE/Home/home.html",
+      "https://www.kfw.de/inlandsfoerderung/Unternehmen/",
+      "https://www.bafa.de/DE/Energie/Energiekostendaempfungsprogramm/Foerderprogramm_Im_Ueberblick/Foerderprogramm_Im_Ueberblick_node.html",
+      "https://www.ihk.de/aachen/innovation/energie/foerdermittel-energieeffizienz/foerderinstrumente-von-bund-und-land-5777344"
+    ]
+  },
+  {
+    "category": "Finanzen & Investitionen",
+    "subcategory": "Finanzierung",
+    "question": "Welche KfW-Programme sind für KMU typisch?",
+    "answer": "Für Investitionen/Betriebsmittel kommen u. a. ERP-Förderkredit KMU (Laufzeit bis 20 Jahre, teils Risikoübernahme) und Programme für Energie/Umwelt infrage. Konditionen variieren je nach Vorhaben und Hausbankprüfung.",
+    "tags": [
+      "KfW",
+      "KMU",
+      "Kredit"
+    ],
+    "sources": [
+      "https://www.kfw.de/inlandsfoerderung/Unternehmen/Investitionen-und-Wachstum/",
+      "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-%28365-366%29/",
+      "https://www.kfw.de/inlandsfoerderung/Unternehmen/Energie-Umwelt/F%C3%B6rderprodukte/F%C3%B6rderprodukte-%28S3%29.html"
+    ]
+  },
+  {
+    "category": "Finanzen & Investitionen",
+    "subcategory": "Preisstrategien",
+    "question": "Wie setze ich Value-Based Pricing pragmatisch um?",
+    "answer": "Segmentiere Kunden nach Werttreibern, ermittle Zahlungsbereitschaft (Experimente, Conjoint, Van Westendorp) und biete Optionen (Good-Better-Best). Richte Preislogik an Outcome/Mehrwert statt an Kosten aus.",
+    "tags": [
+      "Pricing",
+      "Wertbasiert",
+      "Good-Better-Best"
+    ],
+    "sources": [
+      "https://hbr.org/2018/09/the-good-better-best-approach-to-pricing",
+      "https://hbr.org/2016/08/a-quick-guide-to-value-based-pricing",
+      "https://online.hbs.edu/blog/post/value-based-strategy"
+    ]
+  },
+  {
+    "category": "Finanzen & Investitionen",
+    "subcategory": "Risikomanagement",
+    "question": "Wie baue ich Risikomanagement nach ISO 31000 auf?",
+    "answer": "Etabliere Rahmenwerk und Prozess: Risiken identifizieren, analysieren/bewerten, behandeln, überwachen; plus Kommunikation/Dokumentation. Verknüpfe Risiken mit Zielen/KPIs und lege klare Owner fest.",
+    "tags": [
+      "ISO 31000",
+      "Risiken",
+      "Governance"
+    ],
+    "sources": [
+      "https://www.iso.org/standard/65694.html",
+      "https://www.finance.gov.au/sites/default/files/2020-12/Information-Sheet-Overview-Risk-Management-Process.pdf"
+    ]
+  },
+  {
+    "category": "Personal & Leadership",
+    "subcategory": "Teamaufbau & -entwicklung",
+    "question": "Was sagt Googles Project Aristotle über High-Performance-Teams?",
+    "answer": "Zentraler Faktor ist psychologische Sicherheit: Teammitglieder können Risiken eingehen und Fragen stellen, ohne negative Konsequenzen zu fürchten. Danach folgen Klarheit von Struktur/Zielen, Verlässlichkeit, Sinn und Impact.",
+    "tags": [
+      "Psychological Safety",
+      "Teamleistung",
+      "Google"
+    ],
+    "sources": [
+      "https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness",
+      "https://psychsafety.com/googles-project-aristotle/"
+    ]
+  },
+  {
+    "category": "Personal & Leadership",
+    "subcategory": "Employer Branding",
+    "question": "Wie stärke ich mein Employer Branding messbar?",
+    "answer": "Definiere EVP (Werte, Entwicklung, Flexibilität), gleiche sie mit Bewerbererwartungen ab und belege sie mit Proof (Mitarbeiterstories, Karrierepfade, Benefits). Miss Funnel-KPIs (View-to-Apply, Offer-Accept) und eNPS.",
+    "tags": [
+      "Employer Branding",
+      "EVP",
+      "Recruiting"
+    ],
+    "sources": [
+      "https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness"
+    ]
+  },
+  {
+    "category": "Personal & Leadership",
+    "subcategory": "Remote & hybride Teams",
+    "question": "Welche Praktiken bewähren sich in hybriden Teams?",
+    "answer": "Arbeite „async-first“ (klare Doks, Entscheidungslogs), definiere Meeting-Standards (Ziel, Agenda, Owner), und tracke Output- statt Präsenz-KPIs. Teamrituale für Bindung (Weeklies, virtuelle Donuts) erhöhen Kohäsion.",
+    "tags": [
+      "Remote Work",
+      "Hybrid",
+      "Async"
+    ],
+    "sources": [
+      "https://rework.withgoogle.com/intl/en/guides/understanding-team-effectiveness"
+    ]
+  },
+  {
+    "category": "Persönlichkeitsentwicklung & Unternehmermindset",
+    "subcategory": "Entscheidungsfindung",
+    "question": "Welche schnellen Entscheidungsframeworks helfen im Alltag?",
+    "answer": "Für reversible Entscheidungen nutze 70/30-Heuristik (bei ~70 % Info entscheiden). Für komplexe Themen hilft eine einfache Pre-Mortem-Übung: Denke durch, warum die Entscheidung scheitern könnte, und sichere Gegenmaßnahmen.",
+    "tags": [
+      "Decision-Making",
+      "Heuristiken",
+      "Pre-Mortem"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Persönlichkeitsentwicklung & Unternehmermindset",
+    "subcategory": "Resilienz & Stress",
+    "question": "Wie stärke ich Resilienz als Unternehmer:in?",
+    "answer": "Nutze Stress-Journaling (Trigger/Muster), klare Grenzen (Deep-Work-Blöcke), soziale Unterstützung (Peer-Gruppe) und Erholung als Pflichttermin. Miss Belastung per Wochen-Retro (Energie- vs. Energie-Vampire).",
+    "tags": [
+      "Resilienz",
+      "Stress",
+      "Erholung"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Persönlichkeitsentwicklung & Unternehmermindset",
+    "subcategory": "Work-Life-Balance",
+    "question": "Wie verhindere ich dauerhaften Kontextwechsel?",
+    "answer": "Bündle ähnliche Aufgaben (Time-Blocking), plane puffernde Übergänge und schalte Push-Störungen ab. Nutze eine persönliche Kanban-Tafel (To-Do, Doing, Done) mit WIP-Limit, um Überlast sichtbar zu machen.",
+    "tags": [
+      "Zeitmanagement",
+      "Deep Work",
+      "Kanban"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Marketing & Kommunikation",
+    "subcategory": "Suchmaschinenoptimierung (SEO)",
+    "question": "Was sind die SEO-Basics laut Google?",
+    "answer": "Sorge für crawl-/indexierbare Seiten, klare Informationsarchitektur, aussagekräftige Title/Meta-Description, strukturierte Daten wo sinnvoll und hochwertige, nutzerorientierte Inhalte. Mobile- und Performance-Optimierung sind Pflicht.",
+    "tags": [
+      "SEO",
+      "Onpage",
+      "Technical SEO"
+    ],
+    "sources": [
+      "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "https://developers.google.com/search/docs"
+    ]
+  },
+  {
+    "category": "Marketing & Kommunikation",
+    "subcategory": "Content-Marketing",
+    "question": "Wie baue ich einen Content-Plan auf, der konvertiert?",
+    "answer": "Starte vom ICP und den Jobs-to-be-Done; mappen entlang der Journey (Awareness→Consideration→Decision). Für jedes Thema: Suchintention, Content-Format, CTA, Messgröße (Leads, Pipeline, Sales-Assist).",
+    "tags": [
+      "Content Strategy",
+      "ICP",
+      "Funnel"
+    ],
+    "sources": [
+      "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    ]
+  },
+  {
+    "category": "Marketing & Kommunikation",
+    "subcategory": "Social Media",
+    "question": "Worauf fokussiert Social Media im B2B?",
+    "answer": "Thought Leadership (Founder-Brand), Demand Creation (Problembewusstsein statt Feature-Pitch) und Social Proof (Kundenstories). Nutze wenige, konsistente Formate und repurpose Inhalte kanal-gerecht.",
+    "tags": [
+      "B2B",
+      "Demand Gen",
+      "Personal Brand"
+    ],
+    "sources": [
+      "https://online.hbs.edu/blog/post/brand-positioning-statement"
+    ]
+  },
+  {
+    "category": "Vertrieb & Kundenmanagement",
+    "subcategory": "CRM",
+    "question": "Wozu brauche ich ein CRM konkret?",
+    "answer": "Ein CRM bündelt Kontakte, Interaktionen und Deals, schafft Transparenz über Pipeline/Forecast und automatisiert Follow-ups. Ziel: bessere Kundenbeziehungen, effizientere Prozesse und höhere Abschlussquoten.",
+    "tags": [
+      "CRM",
+      "Pipeline",
+      "Forecast"
+    ],
+    "sources": [
+      "https://www.salesforce.com/eu/crm/what-is-crm/",
+      "https://www.salesforce.com/de/crm/what-is-crm/"
+    ]
+  },
+  {
+    "category": "Vertrieb & Kundenmanagement",
+    "subcategory": "Vertriebsstrategien",
+    "question": "Wie strukturiere ich meinen B2B-Sales-Prozess?",
+    "answer": "Definiere Stufen (Prospect→Discovery→Demo→Proposal→Verhandlung→Gewonnen/Verloren) mit Exit-Kriterien. Verknüpfe Aktivitäten (z. B. Anzahl qualifizierter Gespräche/Woche) und halte Deal-Notes zentral im CRM.",
+    "tags": [
+      "Sales Process",
+      "Stages",
+      "MedPICC"
+    ],
+    "sources": [
+      "https://www.salesforce.com/eu/crm/what-is-crm/crm-systems/"
+    ]
+  },
+  {
+    "category": "Vertrieb & Kundenmanagement",
+    "subcategory": "Preisverhandlungen",
+    "question": "Wie verhandle ich Preise ohne Margen zu verlieren?",
+    "answer": "Bereite Concessions-Matrix vor (Rabatt nur gegen Gegenleistung: längere Laufzeit, Volumen, Referenz). Verhandle Wert statt Feature; dokumentiere Entscheidungsbeteiligte und BATNA früh.",
+    "tags": [
+      "Negotiation",
+      "Concessions",
+      "Value Selling"
+    ],
+    "sources": [
+      "https://hbr.org/2016/08/a-quick-guide-to-value-based-pricing"
+    ]
+  },
+  {
+    "category": "Digitalisierung & Technologie",
+    "subcategory": "Prozessautomatisierung",
+    "question": "Wie identifiziere ich Automatisierungskandidaten?",
+    "answer": "Suche hochvolumige, regelbasierte, fehleranfällige Tätigkeiten (z. B. Rechnungseingang, Lead-Routing). Messe Business-Case mit Zeitersparnis, Fehlerrate und Durchlaufzeit; beginne mit Low-Risk-Workflows.",
+    "tags": [
+      "Automation",
+      "RPA",
+      "Workflow"
+    ],
+    "sources": [
+      "https://www.iso.org/standard/65694.html"
+    ]
+  },
+  {
+    "category": "Digitalisierung & Technologie",
+    "subcategory": "KI im Unternehmen",
+    "question": "Welche KI-Use-Cases liefern früh Nutzen?",
+    "answer": "Kundenservice (Antwortvorschläge, Self-Service), Sales-Assist (Notizen, Next-Best-Action) und Marketing (Entwürfe, Segmentierung). Achte auf Datenschutz, Prompt-Protokolle und Human-in-the-Loop.",
+    "tags": [
+      "KI",
+      "GenAI",
+      "Governance"
+    ],
+    "sources": [
+      "https://www.salesforce.com/eu/crm/"
+    ]
+  },
+  {
+    "category": "Digitalisierung & Technologie",
+    "subcategory": "IT-Sicherheit & Datenschutz",
+    "question": "Welche DSGVO-Grundlagen muss ich beachten?",
+    "answer": "Rechtsgrundlage klären, Verzeichnis der Verarbeitungstätigkeiten führen, Informationspflichten erfüllen, TOMs umsetzen, Auftragsverarbeitung regeln und Betroffenenrechte ermöglichen. Dokumentation ist Pflicht (Accountability).",
+    "tags": [
+      "DSGVO",
+      "Datenschutz",
+      "TOMs"
+    ],
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "https://www.ihk.de/koeln/hauptnavigation/recht-steuern/eu-datenschutz-grundverordnung-dsgvo--5220964",
+      "https://www.ihk-muenchen.de/ratgeber/recht/datenschutz/eu-datenschutz-grundverordnung/dokumentationspflichten/"
+    ]
+  },
+  {
+    "category": "Recht & Compliance",
+    "subcategory": "Unternehmensgründung & Rechtsformen",
+    "question": "Worauf achte ich bei der Rechtsformwahl?",
+    "answer": "Abwägung Haftung, Kapitalbedarf, Besteuerung, Verwaltungslast und Investorenfähigkeit. In Deutschland sind UG/GmbH häufige Kapitalgesellschaften; bei internationalen Plänen früh steuer-/gesellschaftsrechtlich beraten lassen.",
+    "tags": [
+      "Rechtsform",
+      "Haftung",
+      "Steuern"
+    ],
+    "sources": [
+      "https://www.ihk.de/duesseldorf/recht-und-steuern/recht/datenschutz/datenschutz-tipps-fuer-unternehmen-4013704"
+    ]
+  },
+  {
+    "category": "Recht & Compliance",
+    "subcategory": "Datenschutz (DSGVO)",
+    "question": "Welche Informationspflichten habe ich nach DSGVO?",
+    "answer": "Art. 12–14 DSGVO verlangen transparente, leicht zugängliche Informationen (Zwecke, Rechtsgrundlage, Speicherdauer, Empfänger, Rechte). Für Websites: Datenschutz-Hinweise und ggf. Cookie-/Tracking-Information.",
+    "tags": [
+      "DSGVO",
+      "Informationspflicht",
+      "Website"
+    ],
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/DE-EN/TXT/?uri=CELEX%3A32016R0679",
+      "https://www.ihk-muenchen.de/ratgeber/recht/datenschutz/eu-datenschutz-grundverordnung/"
+    ]
+  },
+  {
+    "category": "Recht & Compliance",
+    "subcategory": "Vertragsrecht",
+    "question": "Welche Punkte gehören in belastbare B2B-Verträge?",
+    "answer": "Leistungsbeschreibung/Service Level, Vergütung/Preisanpassung, Haftung/Schadensersatz, IP-/Nutzungsrechte, Datenschutz/AVV, Laufzeit/Kündigung, Gerichtsstand/Anwendbares Recht.",
+    "tags": [
+      "AGB",
+      "SaaS",
+      "Haftung"
+    ],
+    "sources": [
+      "https://www.ihk.de/duesseldorf/recht-und-steuern/recht/datenschutz/datenschutz-tipps-fuer-unternehmen-4013704"
+    ]
+  },
+  {
+    "category": "Nachhaltigkeit & Verantwortung",
+    "subcategory": "ESG & CSRD",
+    "question": "Bin ich von der CSRD-Berichtspflicht betroffen und was heißt ESRS?",
+    "answer": "CSRD erweitert die Berichtspflichten und verweist auf ESRS-Standards für Inhalte/Struktur. Prüfe Schwellen/Anwendungszeitpunkte und Materialität; richte früh Datenhaushalt und Verantwortlichkeiten ein.",
+    "tags": [
+      "CSRD",
+      "ESRS",
+      "Sustainability Reporting"
+    ],
+    "sources": [
+      "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en",
+      "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/corporate-sustainability-reporting-directive_en"
+    ]
+  },
+  {
+    "category": "Nachhaltigkeit & Verantwortung",
+    "subcategory": "CSR / ISO 26000",
+    "question": "Wofür nutze ich ISO 26000?",
+    "answer": "ISO 26000 bietet Leitlinien (nicht zertifizierbar) für verantwortungsvolles Handeln: u. a. Menschenrechte, Arbeitspraktiken, Umwelt, faire Betriebs-/Geschäftspraktiken, Konsumentenanliegen und Community-Engagement.",
+    "tags": [
+      "CSR",
+      "ISO 26000",
+      "Leitlinien"
+    ],
+    "sources": [
+      "https://www.iso.org/iso-26000-social-responsibility.html",
+      "https://www.iso.org/standard/42546.html"
+    ]
+  },
+  {
+    "category": "Nachhaltigkeit & Verantwortung",
+    "subcategory": "Impact Investing",
+    "question": "Was versteht man unter Impact Investing?",
+    "answer": "Investitionen mit der Absicht, neben finanzieller Rendite positive, messbare soziale/ökologische Wirkung zu erzielen; charakterisiert durch Intentionalität, Messbarkeit und Transparenz.",
+    "tags": [
+      "Impact",
+      "Investieren",
+      "ESG"
+    ],
+    "sources": [
+      "https://thegiin.org/publication/post/about-impact-investing/",
+      "https://thegiin.org/publication/post/core-characteristics-of-impact-investing/"
+    ]
+  },
+  {
+    "category": "Netzwerk & Kooperation",
+    "subcategory": "Erfolgreiches Netzwerken",
+    "question": "Wie netzwerke ich effizient als Unternehmer:in?",
+    "answer": "Setze auf Geben-vor-Nehmen, klare Positionierung (One-Liner) und regelmäßige, wertstiftende Follow-ups. Plane fixe Networking-Rituale (z. B. 3 neue Kontakte/Woche) und führe Notizen zentral im CRM.",
+    "tags": [
+      "Networking",
+      "Follow-up",
+      "CRM"
+    ],
+    "sources": [
+      "https://www.salesforce.com/eu/crm/what-is-crm/"
+    ]
+  },
+  {
+    "category": "Netzwerk & Kooperation",
+    "subcategory": "Kooperationen zwischen KMU",
+    "question": "Wie prüfe ich, ob eine Kooperation sinnvoll ist?",
+    "answer": "Mache einen komplementären Fit-Check (Zielgruppen, Kanäle, Ressourcen) und einen Test-Pilot mit klaren KPIs. Vereinbare Co-Marketing-Guidelines, Daten-/Lead-Nutzung und Exit-Kriterien.",
+    "tags": [
+      "Kooperation",
+      "Pilot",
+      "KPIs"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  },
+  {
+    "category": "Netzwerk & Kooperation",
+    "subcategory": "Mentoring",
+    "question": "Wie finde ich passende Mentor:innen?",
+    "answer": "Definiere Lernziele, suche gezielt nach Personen mit relevanter Operatorfahrung (Branche/Phase), und kläre Erwartung/Commitment (Format, Häufigkeit). Starte mit „Trial-Sessions“ und bewerte Fit beidseitig.",
+    "tags": [
+      "Mentoring",
+      "Lernziele",
+      "Operatorfahrung"
+    ],
+    "sources": [
+      "https://hbr.org/2015/06/a-better-way-to-map-brand-strategy"
+    ]
+  }
+]
